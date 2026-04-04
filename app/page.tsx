@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import { Shield, Search, FileWarning, Brain, AlertTriangle, ChevronRight } from "lucide-react";
 import ScamCard from "@/components/ScamCard";

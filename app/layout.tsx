@@ -1,14 +1,8 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import EmergencyBanner from "@/components/EmergencyBanner";
-
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
   title: "FW Scam Shield — Protecting Fort Worth Residents from Fraud",
@@ -28,8 +22,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable}`}>
-      <body className="min-h-screen flex flex-col" style={{ fontFamily: "Inter, system-ui, sans-serif" }}>
+    <html lang="en">
+      <body
+        className="min-h-screen flex flex-col"
+        style={{ fontFamily: "Inter, system-ui, -apple-system, sans-serif" }}
+      >
         <EmergencyBanner />
         <Navbar />
         <main className="flex-1">{children}</main>

@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import type { ScamEntry } from "@/lib/types";
 import { getCategoryMeta } from "@/lib/categoryUtils";
