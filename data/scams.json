@@ -369,5 +369,98 @@
     "reportedInDFW": true,
     "lastUpdated": "2024-12-10",
     "source": "FTC, Amazon Security, Apple Support"
+  },
+  {
+    "id": "warrant-arrest-scam",
+    "title": "Warrant or Arrest Threat Scam",
+    "category": "government",
+    "riskLevel": "high",
+    "description": "A caller claims to be from the Tarrant County Sheriff's office or local police. They say there is a warrant for your arrest and you must pay a fine immediately to avoid being arrested. Real law enforcement will never call you and demand payment over the phone.",
+    "howItWorks": "You receive a phone call from someone who says they are a deputy or officer from the Tarrant County Sheriff's Department, Fort Worth Police, or a federal agency. They say there is an active warrant for your arrest for something like failing to appear for jury duty, unpaid fines, or a legal matter. They say officers will come to your home unless you pay the fine right now. They demand payment by gift card, wire transfer, or a payment app. The caller ID may even show the real phone number of the sheriff's office because they use spoofing technology.",
+    "redFlags": [
+      "Real police officers never call to demand payment over the phone for a warrant.",
+      "They demand immediate payment by gift card, wire transfer, or cryptocurrency.",
+      "They threaten to send officers to your home or workplace right away.",
+      "The caller tells you not to call the sheriff's office or anyone else to verify.",
+      "They want you to stay on the phone the entire time while you go buy gift cards."
+    ],
+    "protectionTips": [
+      "Remember: No law enforcement agency will ever call and demand payment over the phone.",
+      "If someone claims to be from the sheriff's office, hang up and call them directly at 817-884-1111.",
+      "Real warrants are handled through the court system, not by phone calls.",
+      "Never buy gift cards to pay a 'fine' — that is always a scam.",
+      "Tell a trusted friend or family member about the call before taking any action."
+    ],
+    "whatToDo": "Hang up the phone. Do not pay anything. Call the Tarrant County Sheriff's Office directly at 817-884-1111 to verify if there is a real warrant. If you already sent money, contact your bank and the gift card company. Report the scam to the Fort Worth Police at 817-392-4222 and the FTC at ReportFraud.ftc.gov.",
+    "exampleMessages": [
+      "This is Deputy Williams from the Tarrant County Sheriff's Department. There is an active warrant for your arrest. To resolve this matter and avoid immediate arrest, you must pay $1,500 in fines today.",
+      "Federal agents have a warrant for your arrest. This is your final opportunity to settle before officers arrive at your home. Call 800-555-0156 immediately."
+    ],
+    "targetDemographic": "Seniors and anyone who may be frightened by threats from authority figures",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-12-13",
+    "source": "Tarrant County Sheriff's Office, Fort Worth PD, FTC"
+  },
+  {
+    "id": "gift-card-payment",
+    "title": "Gift Card Payment Scam",
+    "category": "phone",
+    "riskLevel": "high",
+    "description": "A scammer calls you pretending to be from the government, a utility company, or tech support. They demand that you pay by purchasing gift cards and reading them the numbers on the back. No legitimate business, government agency, or utility company ever accepts gift cards as payment.",
+    "howItWorks": "The scammer contacts you by phone and creates an urgent situation — you owe taxes, your power will be shut off, your computer is infected, or a family member is in trouble. They tell you the only way to fix the problem is to go to a store like Walmart, CVS, or Target and buy gift cards — usually Google Play, iTunes, Amazon, or Visa gift cards. They stay on the phone with you while you drive to the store and buy them. Then they ask you to read the card numbers and PINs from the back. Once you give them the numbers, the money is gone instantly and cannot be recovered.",
+    "redFlags": [
+      "Anyone who asks you to pay for anything with gift cards is running a scam — no exceptions.",
+      "They stay on the phone with you while you go to the store to buy the cards.",
+      "They ask you to read the numbers on the back of the gift cards over the phone.",
+      "They tell you not to tell the store cashier what the cards are for.",
+      "They say gift cards are required for 'tax payments,' 'fines,' 'bail,' or 'fees.'"
+    ],
+    "protectionTips": [
+      "The number one rule: Gift cards are for gifts, not for payments. No legitimate organization accepts them as payment.",
+      "If anyone asks you to buy gift cards to pay for something, it is always a scam.",
+      "Tell the store cashier if someone asked you to buy gift cards for a payment — they are trained to help.",
+      "Hang up on anyone who demands gift card payment, no matter who they claim to be.",
+      "Share this rule with your family and friends: Gift cards are only for gifts."
+    ],
+    "whatToDo": "If you already bought gift cards and shared the numbers, contact the gift card company immediately — they may be able to freeze the funds. Report the scam to the FTC at ReportFraud.ftc.gov. Keep the gift cards and receipts as evidence. Call the Fort Worth Police at 817-392-4222 to file a report.",
+    "exampleMessages": [
+      "To keep your Social Security benefits active, you must purchase $500 in Google Play gift cards and call us back with the card numbers.",
+      "Your Microsoft account has a $499 charge. To get a refund, please go to Walmart or CVS and purchase iTunes gift cards. Read us the numbers on the back."
+    ],
+    "targetDemographic": "Seniors who may not know that gift cards should never be used as payment",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-12-15",
+    "source": "FTC, Fort Worth PD, AARP"
+  },
+  {
+    "id": "job-offer-scam",
+    "title": "Fake Job Offer Scam",
+    "category": "email",
+    "riskLevel": "medium",
+    "description": "You receive an email or text offering you a high-paying job you never applied for. The 'employer' asks you to pay upfront for training materials, a background check, or equipment. Some send you a fake check and ask you to wire back part of the money. The job does not exist.",
+    "howItWorks": "You receive an unsolicited email or text saying you have been selected for a remote job that pays well. The message says no experience is needed. To get started, they ask you to pay for training materials, software, or a background check. Alternatively, they send you a check for your first 'paycheck' or 'equipment fund' that is much more than expected, and ask you to wire back the extra. The check bounces days later, but your wire transfer is already gone.",
+    "redFlags": [
+      "You receive a job offer for a position you never applied for.",
+      "The job requires no experience but offers unusually high pay.",
+      "You are asked to pay money upfront for training, equipment, or a background check.",
+      "They send you a check for more than expected and ask you to send back the difference.",
+      "The entire hiring process happens by email or text — no interview, no video call."
+    ],
+    "protectionTips": [
+      "Never pay money to get a job — legitimate employers do not charge employees to start working.",
+      "Be suspicious of any job offer that comes out of the blue for a position you didn't apply for.",
+      "Research the company — look for a real website, phone number, and physical address.",
+      "Never deposit a check from someone you don't know and send money back.",
+      "If it sounds too good to be true — high pay, no experience needed, work from home — it probably is."
+    ],
+    "whatToDo": "Do not pay any money or deposit any checks. Stop all communication with the 'employer.' Report the scam to the FTC at ReportFraud.ftc.gov. If you deposited a fake check, contact your bank immediately. Report the scam to your state attorney general at 1-800-621-0508.",
+    "exampleMessages": [
+      "Congratulations! You've been selected for a remote customer service position paying $35/hour. To get started, please purchase a $200 training kit and reply with your bank account information for direct deposit.",
+      "We found your resume online and would like to offer you a work-from-home position. No experience needed. Please send $150 for background check processing to begin."
+    ],
+    "targetDemographic": "Job seekers, retirees looking for extra income, young adults",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-11-25",
+    "source": "FTC, BBB, FBI IC3"
   }
 ]
