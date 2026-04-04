@@ -462,5 +462,95 @@
     "reportedInDFW": true,
     "lastUpdated": "2024-11-25",
     "source": "FTC, BBB, FBI IC3"
+  },
+  {
+    "id": "fake-check-overpayment",
+    "title": "Fake Check or Overpayment Scam",
+    "category": "online",
+    "riskLevel": "medium",
+    "description": "Someone sends you a check for more money than they owe you — usually when buying something you listed for sale online. They ask you to deposit the check and wire back the extra amount. The check bounces days later, and you lose the money you wired.",
+    "howItWorks": "You list something for sale on Craigslist, Facebook Marketplace, or another site. A buyer contacts you and agrees to your price, but then sends a check or money order for much more than the amount. They ask you to deposit the check and wire or send back the difference. Your bank may make the funds available within a day or two, so it looks like the check cleared. But days later, the bank discovers the check is fake and takes the money back from your account. Meanwhile, the money you wired to the scammer is gone.",
+    "redFlags": [
+      "A buyer sends a check for more than the agreed-upon price.",
+      "They ask you to wire back the 'extra' money or send it through a payment app.",
+      "The buyer is out of state or overseas and cannot pick up the item in person.",
+      "They are in a big hurry and pressure you to deposit the check and send money back quickly.",
+      "The check looks slightly off — wrong font, smudged printing, or from an unfamiliar bank."
+    ],
+    "protectionTips": [
+      "Never accept a check for more than the selling price — there is no legitimate reason for it.",
+      "If you deposit a check, wait at least two weeks before spending the money to make sure it fully clears.",
+      "Never wire money or send gift cards to someone who overpaid you — this is always a scam.",
+      "Sell locally and accept cash whenever possible.",
+      "Use secure payment methods like PayPal Goods & Services that offer buyer and seller protection."
+    ],
+    "whatToDo": "Do not wire any money back. If you already deposited the check, contact your bank immediately and explain the situation. If you already wired money, contact the wire service (Western Union or MoneyGram) to try to stop the transfer. Report the scam to the FTC at ReportFraud.ftc.gov and the FBI IC3 at ic3.gov.",
+    "exampleMessages": [
+      "Hi, I'd like to buy your item for $200. I accidentally sent a check for $900. Could you please wire me back the $700 difference? Keep $200 for your trouble."
+    ],
+    "targetDemographic": "People selling items online, especially those new to online marketplaces",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-11-18",
+    "source": "FTC, FBI IC3, USPS Postal Inspection Service"
+  },
+  {
+    "id": "ai-voice-clone",
+    "title": "AI Voice Clone Scam",
+    "category": "phone",
+    "riskLevel": "high",
+    "description": "Scammers use artificial intelligence to copy the voice of someone you know — your child, grandchild, or spouse — using audio clips from social media. They call you and the voice sounds exactly like your loved one, asking for emergency money. This is one of the newest and most dangerous scams.",
+    "howItWorks": "Scammers find videos or audio of your family members on Facebook, Instagram, TikTok, or YouTube. Using AI technology, they can create a perfect copy of that person's voice in just a few seconds of audio. Then they call you, and the voice on the phone sounds exactly like your loved one. They say they are in an emergency — a car accident, in jail, at the hospital — and desperately need money. Because the voice sounds real, it is extremely convincing. They may also spoof the caller ID to show your family member's real phone number.",
+    "redFlags": [
+      "The call comes from an unexpected number, even if the voice sounds like someone you know.",
+      "The caller is in a sudden emergency and needs money right away.",
+      "They beg you not to call anyone else to verify the story.",
+      "The voice sounds right but something about the conversation feels slightly off.",
+      "They ask for money through wire transfer, gift cards, cryptocurrency, or a payment app."
+    ],
+    "protectionTips": [
+      "Create a family code word — a secret word that only your real family members know. Ask for it on any emergency call.",
+      "If you receive an emergency call from a loved one, hang up and call them back at their real number.",
+      "Be careful about what your family posts on social media — scammers can clone voices from public videos.",
+      "Set social media accounts to private to limit what strangers can access.",
+      "Tell your family about this scam so everyone knows to verify emergency calls."
+    ],
+    "whatToDo": "Do not send any money. Hang up and call your family member directly at a number you have saved. If you can't reach them, call another family member to verify the story. If you already sent money, contact your bank immediately. Report the scam to the FBI IC3 at ic3.gov and the Fort Worth Police at 817-392-4222.",
+    "exampleMessages": [
+      "[Voice sounds exactly like your child or grandchild]: 'Mom, I'm in real trouble. I was in an accident and I'm at the hospital. I need you to send $1,000 right away. Please don't call anyone else — I'll explain everything later.'"
+    ],
+    "targetDemographic": "Parents and grandparents, especially those with family members active on social media",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-12-15",
+    "source": "FBI IC3, FTC, Fort Worth PD"
+  },
+  {
+    "id": "qr-code-parking",
+    "title": "QR Code Parking Meter Scam",
+    "category": "online",
+    "riskLevel": "medium",
+    "description": "Scammers place fake QR code stickers on parking meters in busy areas. When you scan the code to pay for parking, it takes you to a fake payment website that steals your credit card information. This scam has been reported at Sundance Square and other busy areas in DFW.",
+    "howItWorks": "Scammers print fake QR code stickers and place them on or near parking meters in popular areas like Sundance Square, the Stockyards, or downtown Fort Worth. When you scan the QR code with your phone expecting to pay for parking, it opens a fake website that looks like a real parking payment page. You enter your credit card number, name, and billing address. The scammers now have your financial information and can make fraudulent charges. The real parking meter either doesn't use QR codes or has a different legitimate code.",
+    "redFlags": [
+      "The QR code is on a sticker placed on top of the meter rather than printed directly on it.",
+      "The website URL after scanning doesn't look like an official city or parking website.",
+      "The payment site asks for more information than usual — like your Social Security number or date of birth.",
+      "The sticker looks slightly crooked, different from other meters, or is covering up another code.",
+      "The website has spelling errors or looks slightly different from official parking sites."
+    ],
+    "protectionTips": [
+      "Pay for parking with coins, the ParkMobile app, or at an official pay station instead of scanning QR codes on meters.",
+      "If you scan a QR code, check the website URL carefully before entering any information.",
+      "Look at the QR code closely — if it looks like a sticker placed on top of the meter, do not scan it.",
+      "Download official parking apps like ParkMobile directly from the App Store or Google Play, not from QR codes.",
+      "Report suspicious QR codes on parking meters to Fort Worth's non-emergency line at 817-392-4222."
+    ],
+    "whatToDo": "If you scanned a suspicious QR code and entered your credit card information, contact your bank or credit card company immediately to report the fraud and get a new card. Monitor your bank statements for unauthorized charges. Report the fake QR code to the Fort Worth Police at 817-392-4222 so they can remove it and warn others.",
+    "exampleMessages": [
+      "[Fake QR code on meter leads to:] ParkFW-Payment.net — 'Pay for Parking: Please enter your credit card number, expiration date, CVV, and billing address to complete your parking payment.'"
+    ],
+    "targetDemographic": "Anyone parking in busy downtown areas, visitors unfamiliar with local parking systems",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-12-05",
+    "source": "Fort Worth PD, FBI IC3"
   }
 ]
