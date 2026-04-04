@@ -246,5 +246,128 @@
     "reportedInDFW": true,
     "lastUpdated": "2024-12-08",
     "source": "FBI IC3, FTC, AARP"
+  },
+  {
+    "id": "crypto-investment-scam",
+    "title": "Cryptocurrency Investment Scam",
+    "category": "investment",
+    "riskLevel": "high",
+    "description": "Scammers promise guaranteed high returns on cryptocurrency investments. They use social media ads, fake celebrity endorsements, and flashy websites to lure you in. Once you send your money, it is gone — there is no real investment.",
+    "howItWorks": "You see an ad on social media or receive a message promising huge profits from investing in Bitcoin or other cryptocurrency. The scammer may use fake endorsements from celebrities like Elon Musk or Warren Buffett. They direct you to a professional-looking website where you create an account and 'invest' your money. The website may even show fake profits growing in your account. When you try to withdraw your money, they ask for more fees, taxes, or deposits. Eventually, they stop responding and your money is gone.",
+    "redFlags": [
+      "Anyone who guarantees high returns on an investment is lying — all investments carry risk.",
+      "The opportunity comes through a social media ad, text message, or someone you met online.",
+      "They use celebrity endorsements that seem too good to be true — they are fake.",
+      "You are pressured to invest quickly before the 'opportunity' disappears.",
+      "They ask you to pay with cryptocurrency, wire transfer, or gift cards."
+    ],
+    "protectionTips": [
+      "No legitimate investment guarantees profits — if someone promises guaranteed returns, it is a scam.",
+      "Never invest money based on a social media ad or a tip from someone you met online.",
+      "Research any investment opportunity with the SEC at investor.gov before sending money.",
+      "Talk to a trusted financial advisor before making any investment.",
+      "Be very suspicious of any investment that asks you to pay with cryptocurrency."
+    ],
+    "whatToDo": "Stop sending money immediately. Save all communications, website URLs, and transaction records. Report the scam to the FTC at ReportFraud.ftc.gov, the SEC at sec.gov/tcr, and the FBI IC3 at ic3.gov. Contact your bank or cryptocurrency exchange about the fraudulent transactions.",
+    "exampleMessages": [
+      "Elon Musk is doubling all Bitcoin contributions for the next 24 hours! Send 0.1 BTC and receive 0.2 BTC back. Limited time only!",
+      "I turned $500 into $12,000 in one month using this crypto platform! Click here to get started with a minimum $200 investment."
+    ],
+    "targetDemographic": "People interested in investing, especially those unfamiliar with cryptocurrency",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-12-14",
+    "source": "SEC, FBI IC3, FTC"
+  },
+  {
+    "id": "door-to-door-repair",
+    "title": "Door-to-Door Home Repair Scam",
+    "category": "doorToDoor",
+    "riskLevel": "medium",
+    "description": "Someone knocks on your door offering to fix your roof, driveway, or fence at a low price. They ask for a cash deposit upfront for 'materials.' After you pay, they do poor quality work or disappear entirely. This is very common in Fort Worth after storms and severe weather.",
+    "howItWorks": "After a storm or severe weather, someone knocks on your door. They say they were working on a neighbor's house and noticed damage on your property. They offer a great price to fix it right away and ask for a deposit — usually in cash. Some will start the work but use cheap materials and do a terrible job. Others will take your deposit and never come back. They often do not have a license, insurance, or a real business address.",
+    "redFlags": [
+      "They show up uninvited at your door, especially after a storm.",
+      "They demand a large cash deposit before any work begins.",
+      "They cannot show you a valid contractor's license or proof of insurance.",
+      "They pressure you to make a quick decision — 'This price is only good today.'",
+      "They want to start work immediately without a written contract."
+    ],
+    "protectionTips": [
+      "Never hire a contractor who shows up at your door uninvited.",
+      "Always get at least three written estimates from licensed contractors before agreeing to any work.",
+      "Ask for their contractor's license number and verify it with the Texas Department of Licensing.",
+      "Never pay a large deposit upfront — pay as work is completed.",
+      "Get everything in writing, including the scope of work, materials, timeline, and total cost."
+    ],
+    "whatToDo": "If you paid a deposit and the contractor disappeared, report it to the Fort Worth Police at 817-392-4222. File a complaint with the Texas Attorney General at 1-800-621-0508. Contact your bank about the fraudulent charge. Leave reviews warning others if you can find the company online.",
+    "exampleMessages": [
+      "Hi ma'am, we were just working on your neighbor's roof and noticed you have some damage from the storm. We can fix it today for $300 — but we need a deposit of $150 upfront for materials."
+    ],
+    "targetDemographic": "Homeowners, especially seniors and those in storm-damaged areas",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-11-15",
+    "source": "Fort Worth PD, Texas Attorney General, BBB"
+  },
+  {
+    "id": "fake-charity",
+    "title": "Fake Charity Scam",
+    "category": "phone",
+    "riskLevel": "medium",
+    "description": "Scammers call or email pretending to collect donations for a charity that does not exist. They often target people after natural disasters, around holidays, or during times of crisis. The money goes to the scammer, not to anyone in need.",
+    "howItWorks": "You receive a phone call or email asking you to donate to a charity. The name sounds similar to a real charity but is slightly different. The caller uses emotional stories about veterans, disaster victims, or sick children to pressure you into donating. They want payment by gift card, wire transfer, or cash. Some create fake websites that look very professional. They may also follow up with thank-you calls to ask for additional donations.",
+    "redFlags": [
+      "The charity name sounds similar to a well-known charity but is slightly different.",
+      "They pressure you to donate right now and won't give you time to research.",
+      "They ask for donations by gift card, wire transfer, or cryptocurrency.",
+      "They cannot give you specific details about how your donation will be used.",
+      "They thank you for a donation you don't remember making, then ask for more."
+    ],
+    "protectionTips": [
+      "Research any charity before donating at give.org or charitynavigator.org.",
+      "Never donate to a charity that contacts you by phone asking for gift cards or wire transfers.",
+      "Donate directly through the charity's official website — not through links in emails or texts.",
+      "Ask for the charity's exact name, address, and tax ID number so you can verify it.",
+      "Take your time — real charities will happily give you time to research before donating."
+    ],
+    "whatToDo": "Do not donate. If you already donated, contact your bank or credit card company. Report the fake charity to the FTC at ReportFraud.ftc.gov and the Texas Attorney General at 1-800-621-0508. You can also report it to the National Association of State Charity Officials.",
+    "exampleMessages": [
+      "This is the Fort Worth Veterans Support Fund. We're calling to ask for your help supporting local veterans this holiday season. A donation of just $50 makes a big difference.",
+      "In response to the recent tornado, we're collecting donations for displaced families in North Texas. Can we count on your support today?"
+    ],
+    "targetDemographic": "Generous seniors and people who want to help after disasters",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-12-02",
+    "source": "FTC, BBB Wise Giving Alliance"
+  },
+  {
+    "id": "amazon-account-phishing",
+    "title": "Amazon or Apple Account Locked Email",
+    "category": "email",
+    "riskLevel": "medium",
+    "description": "You receive an email that looks like it's from Amazon or Apple saying your account has been locked due to suspicious activity. The email includes a link to 'verify' or 'unlock' your account. The link goes to a fake website that steals your username, password, and credit card information.",
+    "howItWorks": "An email arrives in your inbox that looks almost exactly like a real Amazon or Apple email. It uses their logos, colors, and formatting. The email says your account has been locked, your payment method declined, or there is suspicious activity. It tells you to click a button to fix the problem. The link takes you to a fake website that looks identical to the real login page. When you enter your username and password, the scammer captures them and can now access your real account.",
+    "redFlags": [
+      "The sender's email address looks strange — it's not from @amazon.com or @apple.com.",
+      "The email creates urgency — your account will be 'permanently deleted' if you don't act.",
+      "Hovering over the link shows a web address that is not amazon.com or apple.com.",
+      "The email has spelling mistakes or awkward grammar.",
+      "You are asked to enter your password, credit card number, or Social Security number."
+    ],
+    "protectionTips": [
+      "Never click links in emails about account problems — go directly to amazon.com or apple.com by typing it in your browser.",
+      "Check the sender's email address carefully — scam emails come from fake addresses.",
+      "Look for spelling mistakes and odd formatting — real companies proofread their emails.",
+      "When in doubt, call Amazon at 1-888-280-4331 or Apple at 1-800-275-2273 directly.",
+      "Enable two-factor authentication on your Amazon and Apple accounts for extra security."
+    ],
+    "whatToDo": "Do not click any links in the email. If you already entered your information on a fake site, go to the real Amazon or Apple website immediately and change your password. Check your account for unauthorized orders or changes. Contact your credit card company if you entered payment information. Report the phishing email to the FTC at ReportFraud.ftc.gov.",
+    "exampleMessages": [
+      "Your Amazon account has been locked due to suspicious activity. Click here to verify your identity and restore access immediately.",
+      "Apple ID Alert: Your account has been disabled for security reasons. Verify now to prevent permanent deletion of your Apple ID."
+    ],
+    "targetDemographic": "Anyone with an Amazon or Apple account, especially seniors who shop online",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-12-10",
+    "source": "FTC, Amazon Security, Apple Support"
   }
 ]
