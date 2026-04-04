@@ -1,1 +1,250 @@
-[]
+[
+  {
+    "id": "irs-tax-impersonation",
+    "title": "IRS Tax Impersonation Call",
+    "category": "government",
+    "riskLevel": "high",
+    "description": "Scammers call pretending to be from the IRS. They say you owe back taxes and threaten to have you arrested if you don't pay right away. They demand payment through gift cards or wire transfers, which the real IRS would never do.",
+    "howItWorks": "You receive a phone call, often from a number that looks like it's from Washington, D.C. The caller says they are an IRS agent and that you owe thousands of dollars in unpaid taxes. They threaten arrest, deportation, or loss of your driver's license if you don't pay immediately. They tell you to buy gift cards or send a wire transfer. Sometimes they already know your name and address to sound more convincing.",
+    "redFlags": [
+      "The caller demands immediate payment and won't let you hang up or call back.",
+      "They ask you to pay with gift cards, wire transfers, or cryptocurrency.",
+      "They threaten you with arrest, deportation, or revoking your license.",
+      "The caller tells you not to talk to anyone else about the call.",
+      "They claim your Social Security number will be 'suspended' if you don't pay."
+    ],
+    "protectionTips": [
+      "Remember: The real IRS will always contact you by mail first, never by phone.",
+      "The IRS never demands immediate payment or threatens arrest over the phone.",
+      "No government agency accepts gift cards as payment — ever.",
+      "Hang up immediately if you receive a threatening call claiming to be the IRS.",
+      "If you're worried, call the real IRS directly at 1-800-829-1040."
+    ],
+    "whatToDo": "Hang up the phone immediately. Do not give them any money or personal information. Report the call to the Treasury Inspector General at 1-800-366-4484. You can also report it to the FTC at ReportFraud.ftc.gov.",
+    "exampleMessages": [
+      "This is Agent Johnson from the IRS. You owe $3,847 in back taxes. If you do not pay immediately, police will arrest you within the hour. Call us back at 800-555-0198.",
+      "Final notice: The IRS has filed a lawsuit against your Social Security number. To stop your arrest, call 800-555-0147 immediately."
+    ],
+    "targetDemographic": "Seniors and immigrants who may be intimidated by government authority",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-12-15",
+    "source": "FTC, Treasury Inspector General"
+  },
+  {
+    "id": "medicare-replacement",
+    "title": "Medicare Card Replacement Scam",
+    "category": "government",
+    "riskLevel": "high",
+    "description": "Scammers call claiming your Medicare card is expiring or needs to be replaced. They ask for your Medicare number, Social Security number, and other personal details. They use this information to steal your identity or bill fake medical services to your account.",
+    "howItWorks": "You get a phone call from someone claiming to be from Medicare. They say your Medicare card is outdated and a new one will be mailed to you. But first, they need to 'verify' your Medicare ID number, Social Security number, and date of birth. Once they have this information, they can commit medical identity theft — billing Medicare for services you never received or opening accounts in your name.",
+    "redFlags": [
+      "Medicare will never call you to ask for your Medicare number — they already have it.",
+      "The caller asks for your Social Security number to 'verify your identity.'",
+      "They say your card is 'expiring' — Medicare cards do not expire.",
+      "The caller pressures you to act quickly or you'll lose your benefits.",
+      "They ask for bank account or credit card information."
+    ],
+    "protectionTips": [
+      "Never give your Medicare number to someone who calls you — Medicare already has your number.",
+      "Real Medicare representatives will never call asking for personal information.",
+      "If someone calls about your Medicare card, hang up and call Medicare directly at 1-800-633-4227.",
+      "Guard your Medicare card like you would a credit card.",
+      "Review your Medicare statements regularly for services you didn't receive."
+    ],
+    "whatToDo": "Hang up immediately. If you already shared your Medicare number, call Medicare at 1-800-633-4227 to report the fraud. Also contact the Senior Medicare Patrol at 1-877-808-2468. Review your Medicare Summary Notice for any unfamiliar charges.",
+    "exampleMessages": [
+      "This is Medicare. Your Medicare card is expiring and must be replaced. To receive your new card, please provide your Medicare ID number and date of birth.",
+      "Hello, this is the Medicare Benefits Center. We're issuing updated cards with a new chip for added security. We just need to verify your information."
+    ],
+    "targetDemographic": "Seniors age 65 and older who are Medicare beneficiaries",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-11-20",
+    "source": "Centers for Medicare & Medicaid Services, FTC"
+  },
+  {
+    "id": "grandparent-emergency",
+    "title": "Grandparent Emergency Scam",
+    "category": "phone",
+    "riskLevel": "high",
+    "description": "A caller pretends to be your grandchild and says they are in an emergency — like a car accident, jail, or hospital. They beg you to send money immediately and plead with you not to tell anyone else in the family. Some scammers now use AI to clone a real family member's voice.",
+    "howItWorks": "Your phone rings and someone says 'Grandma?' or 'Grandpa?' in a panicked voice. They claim to be your grandchild and say they are in serious trouble — arrested, in a car accident, or stuck in a foreign country. They beg you to wire money or buy gift cards to help them. They insist you keep it secret and not call their parents. A second person may get on the phone pretending to be a lawyer or police officer. They may use AI voice cloning to sound exactly like your real grandchild.",
+    "redFlags": [
+      "The caller says 'Grandma?' or 'Grandpa?' and waits for you to say a name — then pretends to be that person.",
+      "They beg you not to tell anyone else in the family.",
+      "They need money sent immediately through wire transfer, gift cards, or cryptocurrency.",
+      "A second person gets on the phone claiming to be a lawyer or bail bondsman.",
+      "The story involves an emergency in another city or country."
+    ],
+    "protectionTips": [
+      "If someone calls claiming to be your grandchild, hang up and call your grandchild directly at their real number.",
+      "Create a family code word that only your real family members would know.",
+      "Never send money based on a phone call alone — always verify the story first.",
+      "Ask the caller a question only your real grandchild would know the answer to.",
+      "Tell a trusted family member about the call before sending any money."
+    ],
+    "whatToDo": "Do not send any money. Hang up and call your grandchild or their parent at a number you already have saved. If you already sent money, contact your bank or the gift card company immediately. Report the scam to the Fort Worth Police at 817-392-4222 and the FTC at ReportFraud.ftc.gov.",
+    "exampleMessages": [
+      "Grandma? It's me, Tyler. I'm in so much trouble. I got in a car accident in Mexico and I'm in jail. Please don't tell Mom and Dad — just send $2,000 for bail. Please hurry.",
+      "Hi Grandpa, it's Sarah. I'm in the hospital. I need you to buy some Google Play cards and read me the numbers. Don't call Mom, she'll just worry."
+    ],
+    "targetDemographic": "Grandparents and older adults with grandchildren",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-12-10",
+    "source": "FBI IC3, FTC, Fort Worth PD"
+  },
+  {
+    "id": "social-security-suspension",
+    "title": "Social Security Number Suspension Scam",
+    "category": "government",
+    "riskLevel": "high",
+    "description": "You receive an automated phone call saying your Social Security number has been 'suspended' because of suspicious or criminal activity. The recording tells you to press 1 or call a number to fix the problem. The goal is to steal your Social Security number and personal information.",
+    "howItWorks": "You get a robocall with a recorded message that sounds official. It says your Social Security number has been linked to fraud and will be suspended or deactivated unless you take action. When you press 1 or call the number, a fake 'agent' asks you to confirm your Social Security number, date of birth, and bank information. They may ask you to move money to a 'safe account' — which is actually their account.",
+    "redFlags": [
+      "The Social Security Administration never 'suspends' Social Security numbers — that is not a real thing.",
+      "The call comes from a robocall or automated recording.",
+      "They ask you to 'confirm' your Social Security number.",
+      "They tell you to move your money to a 'safe account' for protection.",
+      "The caller ID shows a Washington, D.C. area code to look official."
+    ],
+    "protectionTips": [
+      "Remember: The Social Security Administration will never call to threaten you or ask for your number.",
+      "Your Social Security number cannot be 'suspended' — that is not how it works.",
+      "If you get this call, hang up immediately.",
+      "Never give your Social Security number to someone who calls you.",
+      "Call the real Social Security Administration at 1-800-772-1213 if you are concerned."
+    ],
+    "whatToDo": "Hang up the phone right away. Do not press any buttons or call any numbers from the recording. If you gave out your Social Security number, call the real SSA at 1-800-772-1213 and place a fraud alert on your credit reports. Report the call to the FTC at ReportFraud.ftc.gov.",
+    "exampleMessages": [
+      "Your Social Security number has been suspended due to suspicious activity. Press 1 to speak with an officer, or your account will be permanently deactivated.",
+      "We have detected illegal activity linked to your Social Security number. To avoid arrest, call the Social Security Administration immediately at 800-555-0123."
+    ],
+    "targetDemographic": "Seniors who depend on Social Security benefits",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-12-01",
+    "source": "Social Security Administration OIG, FTC"
+  },
+  {
+    "id": "tech-support-popup",
+    "title": "Tech Support Pop-Up Scam",
+    "category": "tech_support",
+    "riskLevel": "high",
+    "description": "A scary pop-up appears on your computer screen saying your computer is infected with a virus. It tells you to call a phone number for 'Microsoft' or 'Apple' support. When you call, the scammer asks for remote access to your computer and charges you hundreds of dollars for fake repairs.",
+    "howItWorks": "While browsing the internet, a full-screen pop-up suddenly appears with loud alarms or flashing warnings. It says your computer is infected or your data is at risk. The pop-up displays a phone number to call for help. When you call, a person pretending to be from Microsoft or Apple asks you to let them connect to your computer remotely. Once connected, they pretend to find problems and charge you $200-$500 to 'fix' them. They may also install actual malware or steal your passwords and banking information.",
+    "redFlags": [
+      "A pop-up with urgent warnings, alarms, or countdown timers appears in your web browser.",
+      "The pop-up tells you to call a phone number — real virus alerts from your computer never do this.",
+      "The 'technician' asks you to download software so they can control your computer remotely.",
+      "They ask for payment by gift card, wire transfer, or cryptocurrency.",
+      "The pop-up locks your screen or browser and won't let you close it normally."
+    ],
+    "protectionTips": [
+      "Real virus warnings from Windows or Mac never include a phone number to call.",
+      "If you see a scary pop-up, do not call the number — close the browser or restart your computer.",
+      "Press Ctrl+Alt+Delete on Windows or Command+Q on Mac to force-close the browser.",
+      "Never let a stranger connect to your computer remotely.",
+      "If you need tech help, call a trusted local computer repair shop or a family member who is tech-savvy."
+    ],
+    "whatToDo": "Close the pop-up by pressing Ctrl+Alt+Delete (Windows) or Command+Q (Mac) and force-closing your browser. If you cannot close it, hold down the power button to shut off your computer. If you already gave remote access, disconnect from the internet immediately, run a virus scan, and change all your passwords from a different device. Contact your bank if you shared financial information.",
+    "exampleMessages": [
+      "CRITICAL ALERT: Your computer has been infected with a virus. Do not shut down your computer. Call Microsoft Support immediately: 1-800-555-0167. Your files are at risk.",
+      "Apple Security Alert: Suspicious activity detected on your device. Call Apple Support at 1-800-555-0189 immediately to prevent data loss."
+    ],
+    "targetDemographic": "Seniors and people who are less comfortable with technology",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-12-05",
+    "source": "FTC, Microsoft Security"
+  },
+  {
+    "id": "fake-package-delivery",
+    "title": "Fake Package Delivery Text",
+    "category": "text",
+    "riskLevel": "medium",
+    "description": "You receive a text message saying a package could not be delivered to your address. The text includes a link to 'reschedule' or 'track' the package. The link takes you to a fake website designed to steal your personal information or credit card number.",
+    "howItWorks": "A text message arrives claiming to be from USPS, FedEx, UPS, or Amazon. It says there is a problem with a delivery and you need to click a link to fix it. The link takes you to a website that looks like the real shipping company's site. It asks you to enter your name, address, and credit card number to pay a small 'redelivery fee.' The website is fake and your information goes straight to the scammers.",
+    "redFlags": [
+      "You receive a delivery notification for a package you did not order.",
+      "The text message includes a link with a strange or misspelled web address.",
+      "The link asks for your credit card number or Social Security number.",
+      "The message creates urgency — saying the package will be returned if you don't act now.",
+      "The text comes from a regular phone number, not an official short code."
+    ],
+    "protectionTips": [
+      "Never click links in unexpected text messages about deliveries.",
+      "If you are expecting a package, go directly to the carrier's official website to track it.",
+      "USPS, FedEx, and UPS will never ask for your credit card via text message.",
+      "Delete suspicious delivery texts immediately.",
+      "Check the sender's phone number — real carriers use official short codes, not regular phone numbers."
+    ],
+    "whatToDo": "Do not click the link. Delete the text message. If you already clicked the link and entered information, contact your credit card company immediately to report the fraud. Change any passwords you may have entered. Report the text to the FTC at ReportFraud.ftc.gov and forward it to 7726 (SPAM).",
+    "exampleMessages": [
+      "USPS: Your package could not be delivered. Reschedule delivery here: track-usps-pkg.com/redeliver",
+      "FedEx Alert: Package #7749832 is on hold. Verify your address to avoid return: fedex-verify-pkg.net"
+    ],
+    "targetDemographic": "Anyone who shops online, especially seniors who may not recognize fake websites",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-12-12",
+    "source": "USPS Postal Inspection Service, FTC"
+  },
+  {
+    "id": "utility-shutoff-threat",
+    "title": "Utility Shutoff Threat Scam",
+    "category": "phone",
+    "riskLevel": "high",
+    "description": "A caller pretends to be from your electric, water, or gas company. They say your service will be shut off within the hour unless you make an immediate payment. They demand payment by gift card, wire transfer, or a payment app. Your real utility company will never do this.",
+    "howItWorks": "You receive a phone call from someone claiming to be from Oncor Electric, Fort Worth Water, or Atmos Gas. They say your account is past due and that a technician is on the way to shut off your service within 30 to 60 minutes. They say you can stop the shutoff by paying immediately over the phone with a gift card or wire transfer. They create panic so you don't have time to think or verify. Some scammers even show up in person wearing fake uniforms.",
+    "redFlags": [
+      "The caller says your service will be disconnected in the next hour unless you pay right now.",
+      "They demand payment by gift card, prepaid debit card, or wire transfer.",
+      "The caller won't let you hang up and call your utility company directly.",
+      "They threaten to send someone to your home immediately.",
+      "The call comes on a weekend or holiday when utility offices are closed."
+    ],
+    "protectionTips": [
+      "Your utility company will always send you a written notice before disconnecting service.",
+      "No legitimate utility company accepts gift cards as payment.",
+      "If someone calls threatening shutoff, hang up and call the number on your utility bill.",
+      "Oncor: 1-888-313-4747. Fort Worth Water: 817-392-4477. Atmos Gas: 1-888-286-6700.",
+      "Never let someone into your home who shows up unexpectedly claiming to be from the utility company."
+    ],
+    "whatToDo": "Hang up the phone immediately. Call your utility company directly using the number on your bill or their official website. Do not use any number the caller gives you. If you already made a payment, contact your bank or the gift card company right away. Report the scam to Fort Worth Police at 817-392-4222.",
+    "exampleMessages": [
+      "This is Oncor Electric. Your account is 60 days past due. Your power will be disconnected in 45 minutes unless you pay $287 immediately. To pay by phone, press 1.",
+      "Fort Worth Water Department: Your water service will be shut off in one hour due to non-payment. Call 800-555-0134 immediately to prevent disconnection."
+    ],
+    "targetDemographic": "Homeowners, seniors, and anyone who fears losing essential services",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-11-30",
+    "source": "Oncor Electric, Fort Worth PD, FTC"
+  },
+  {
+    "id": "romance-scam",
+    "title": "Romance Scam",
+    "category": "romance",
+    "riskLevel": "high",
+    "description": "Someone you meet online — on a dating site, Facebook, or other social media — builds a close relationship with you over weeks or months. Once they have your trust, they ask for money for a fake emergency. They may claim to be in the military, working overseas, or on an oil rig.",
+    "howItWorks": "A scammer creates a fake profile with attractive photos stolen from someone else. They contact you on a dating site or social media and start a relationship. They are charming, attentive, and say all the right things. Over weeks or months, they build deep emotional trust. Then they start asking for money — for a plane ticket to visit you, a medical emergency, a business problem, or to get through customs. They always have a reason they cannot video chat or meet in person. The requests for money increase over time.",
+    "redFlags": [
+      "They say they love you very quickly, sometimes within days or weeks.",
+      "They can never meet in person or do a video call — always making excuses.",
+      "They claim to be in the military, working on an oil rig, or stuck overseas.",
+      "They ask you to send money, gift cards, or cryptocurrency for an emergency.",
+      "Their social media profile is new, has few friends, and very few photos."
+    ],
+    "protectionTips": [
+      "Never send money to someone you have not met in person.",
+      "Do a reverse image search on their profile photos to see if they are stolen from someone else.",
+      "Be suspicious if they avoid video calls or keep canceling plans to meet.",
+      "Talk to a trusted friend or family member about the relationship before sending any money.",
+      "Take it slow — scammers rush emotional connections to build trust quickly."
+    ],
+    "whatToDo": "Stop all contact with the person immediately. Do not send any more money. Save all messages and photos as evidence. Report the fake profile to the dating site or social media platform. File a report with the FTC at ReportFraud.ftc.gov and the FBI IC3 at ic3.gov. Talk to someone you trust — there is no shame in being targeted by a professional scammer.",
+    "exampleMessages": [
+      "I know we haven't met in person yet, but I feel like I've known you my whole life. I hate to ask, but I'm stuck overseas and need $500 for a medical emergency. I'll pay you back the moment I get home.",
+      "My darling, I'm so close to coming to see you. I just need $1,200 for my plane ticket. My bank account is frozen because of my work overseas. Can you send it through Zelle or a wire transfer?"
+    ],
+    "targetDemographic": "Lonely seniors, recently widowed or divorced individuals",
+    "reportedInDFW": true,
+    "lastUpdated": "2024-12-08",
+    "source": "FBI IC3, FTC, AARP"
+  }
+]
