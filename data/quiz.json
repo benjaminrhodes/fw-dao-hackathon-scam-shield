@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "scenario": "You receive this text message:\n\n\"USPS ALERT: Your package #9400111899223417 could not be delivered. Update your delivery address within 24 hours or it will be returned: http://usps-redelivery.info/track\"",
+    "scenarioType": "text",
+    "options": [
+      "Click the link right away so you don't miss your package",
+      "Reply STOP to unsubscribe",
+      "Do not click the link — go directly to the real USPS website (usps.com) to check your tracking number",
+      "Forward the text to a family member to handle"
+    ],
+    "correctAnswer": 2,
+    "explanation": "This is a fake package delivery text, also called 'smishing.' The link goes to a fake website designed to steal your personal or payment information. The real USPS (usps.com) will never ask you to click a random link in a text message. Always type the official website address yourself — never click links from unexpected texts.",
+    "relatedScamId": "fake-package-delivery"
+  },
+  {
+    "id": 2,
+    "scenario": "You get a call from someone who says: \"This is Agent Daniel Harris from the IRS. We have filed a lawsuit against your Social Security number due to unpaid taxes. If you do not call us back at 1-800-555-0198 within one hour, a police officer will be sent to your home to arrest you.\"",
+    "scenarioType": "phone",
+    "options": [
+      "Call back the number right away to avoid arrest",
+      "Pay the taxes with a gift card to settle the issue quickly",
+      "Hang up — the IRS never threatens arrest over the phone or demands immediate payment",
+      "Give them your Social Security number to verify your identity"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The IRS will never call you out of the blue and threaten arrest. They always contact you by mail first. They also never demand gift cards, wire transfers, or cryptocurrency as payment. This is a classic IRS impersonation scam. If you are ever unsure about a tax issue, call the real IRS directly at 1-800-829-1040.",
+    "relatedScamId": "irs-tax-impersonation"
+  },
+  {
+    "id": 3,
+    "scenario": "Late at night you get a call. A panicked voice you almost recognize says: \"Grandma, it's me! I'm in jail in Mexico. I was in a car accident and the police say I need $3,000 cash wired tonight or I can't come home. Please don't tell Mom and Dad — just help me!\"",
+    "scenarioType": "phone",
+    "options": [
+      "Wire the money immediately — your grandchild needs you",
+      "Hang up and call your grandchild directly on the phone number you already have to confirm it's really them",
+      "Ask the caller for more personal details to verify who they are",
+      "Send half the money tonight and the rest tomorrow"
+    ],
+    "correctAnswer": 1,
+    "explanation": "This is the grandparent emergency scam. Scammers use AI voice cloning or just guess — they know grandparents will recognize a 'familiar' panicked voice. The key red flag is urgency combined with secrecy ('don't tell Mom and Dad'). Always hang up and call your grandchild directly using a number YOU look up yourself. Real emergencies can wait 60 seconds for you to verify.",
+    "relatedScamId": "grandparent-emergency"
+  },
+  {
+    "id": 4,
+    "scenario": "A pop-up fills your entire computer screen with a loud alarm and a message: \"VIRUS DETECTED! Your computer has been locked. Call Microsoft Support NOW at 1-888-555-0247 before your files are deleted.\"",
+    "scenarioType": "text",
+    "options": [
+      "Call the number immediately to protect your files",
+      "Click the 'X' to close the pop-up first",
+      "Do not call the number — close your browser (or restart your computer), then run your own antivirus scan",
+      "Pay the fee they ask for to unlock your computer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "This is a tech support pop-up scam. Microsoft, Apple, and Google will NEVER display a phone number on your screen or call you about a virus. These pop-ups are designed to frighten you. To close it, press Ctrl+W (Windows) or force-quit your browser. If you cannot close it, hold the power button to restart your computer. Never call the number shown.",
+    "relatedScamId": "tech-support-popup"
+  },
+  {
+    "id": 5,
+    "scenario": "Which of these is a warning sign that someone asking to be your romantic partner online might be a scammer?\n\nThey are very attractive in their photos, they claim to work overseas (oil rig, military, doctor abroad), they profess deep love very quickly, and after weeks of chatting they ask you to send money for a plane ticket to visit you.",
+    "scenarioType": "statement",
+    "options": [
+      "They work overseas — that is perfectly normal",
+      "They are attractive in their photos",
+      "They expressed love quickly AND they are asking for money before you have ever met in person",
+      "They want to video chat with you"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Romance scammers build trust over weeks or months, then always find a reason they need money — a plane ticket, a medical emergency, a business deal gone wrong. The biggest warning signs together are: love bombing (saying 'I love you' very fast), never being able to meet in person or video chat with their real face, and eventually asking for money. Real romantic partners will never ask you for money before meeting you.",
+    "relatedScamId": "romance-scam"
+  },
+  {
+    "id": 6,
+    "scenario": "A caller says: \"This is Oncor Electric. Your power will be shut off in 45 minutes because your last payment bounced. To keep your lights on, you must pay right now with Google Play gift cards. Go to CVS, buy the cards, scratch off the numbers, and read them to me while you're still in the store.\"",
+    "scenarioType": "phone",
+    "options": [
+      "Buy the gift cards quickly — you don't want your power cut off",
+      "Ask the caller to give you your account number to confirm it's really your utility company",
+      "Hang up — real utility companies never accept gift cards as payment",
+      "Pay half by gift card and ask to mail a check for the rest"
+    ],
+    "correctAnswer": 2,
+    "explanation": "No real utility company — Oncor, Atmos Energy, or anyone else — will ever ask you to pay with gift cards. Gift cards are for gifts, not bills. The urgency ('45 minutes!') is a pressure tactic to stop you from thinking clearly. If you ever worry about your utility account, hang up and call the number printed on your actual bill.",
+    "relatedScamId": "utility-shutoff-threat"
+  },
+  {
+    "id": 7,
+    "scenario": "You receive this email:\n\nSender: medicare-benefits@gov-medicare-update.com\nSubject: Action Required: Claim Your New 2026 Medicare Card\n\n\"Dear Medicare Member, your current card expires soon. To receive your free replacement card, verify your Medicare number, date of birth, and bank account for the $0 premium deduction. Respond within 72 hours.\"",
+    "scenarioType": "email",
+    "options": [
+      "Reply with your Medicare number — it's free and sounds official",
+      "This email is legitimate because it mentions Medicare",
+      "This is a phishing scam — Medicare cards do not expire, and Medicare will never ask for your bank account by email",
+      "Forward it to your doctor's office to handle"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Medicare cards do not expire and are never 'replaced' through an email link. The sender address ends in '.com' and uses 'gov-medicare-update' — real government emails end in '.gov' (medicare.gov). Medicare will never ask for your bank account information by email or phone. If someone asks for your Medicare number, treat it like your Social Security number — guard it carefully.",
+    "relatedScamId": "medicare-replacement"
+  },
+  {
+    "id": 8,
+    "scenario": "You park your car at Sundance Square in Fort Worth and see a QR code sticker on the parking meter with a sign that says 'Scan to Pay for Parking.' You scan it and a website asks for your credit card number.",
+    "scenarioType": "statement",
+    "options": [
+      "Enter your credit card — QR codes on meters are always safe",
+      "Be cautious — check whether the QR code sticker was placed over the meter's original instructions, and look up the official parking payment app or kiosk instead",
+      "The website must be official since it was on a city meter",
+      "Only enter your card if the website shows a padlock icon in the browser"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Scammers place fake QR code stickers on top of real parking meters in cities across Texas, including Fort Worth and Dallas. Always look closely — if a sticker seems to be placed over the original meter label, it may be fake. Fort Worth parking meters use the ParkMobile app or the meter keypad. When in doubt, pay at the physical kiosk or use the official city parking app you download directly from the app store.",
+    "relatedScamId": "qr-code-parking"
+  },
+  {
+    "id": 9,
+    "scenario": "True or False: If a caller sounds exactly like your grandson's voice — same accent, same nickname for you, same tone — it is definitely really him.",
+    "scenarioType": "statement",
+    "options": [
+      "True — no one can perfectly copy a person's voice",
+      "False — AI voice cloning technology can recreate someone's voice using just a few seconds of audio from social media",
+      "True — scammers can only fake voices on TV, not on regular phone calls",
+      "False, but only if the caller asks for money"
+    ],
+    "correctAnswer": 1,
+    "explanation": "This is FALSE. AI voice cloning is real and is being used in scams right now. Scammers can grab a short video from your grandchild's social media, run it through a free AI tool, and recreate their voice convincingly. The safest defense is to create a secret family 'code word' that only real family members know. If someone calls in an emergency, ask for the code word before doing anything.",
+    "relatedScamId": "ai-voice-clone"
+  },
+  {
+    "id": 10,
+    "scenario": "A friend you met at church asks if you can help him. He says: \"My business partner owes me $10,000 but he can only send it as gift cards because of a bank hold. Can I have the gift card numbers and I'll pay you back in cash plus $500 for your trouble?\"",
+    "scenarioType": "statement",
+    "options": [
+      "Help him — you know him from church so he must be trustworthy",
+      "Ask to see the gift cards first before agreeing",
+      "Decline — this is a gift card payment scam; there is no 'bank hold' that forces someone to use gift cards, and you will lose your money",
+      "Only do it if you get the $500 bonus in advance"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Banks do not force anyone to use gift cards — this story is always a lie. This is called a gift card scam or 'money mule' scheme. You would buy the gift cards with your own money, give him the numbers, and he disappears. The 'bonus' makes it feel like a deal, but you will never see it. Scammers often pose as trusted community members — church, neighbors, friends of friends. No legitimate transaction ever requires gift card numbers.",
+    "relatedScamId": "gift-card-payment"
+  }
+]

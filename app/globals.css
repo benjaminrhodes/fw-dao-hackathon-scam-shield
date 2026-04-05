@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+/* ============================================================
+   FW Scam Shield — Design System
+   Light-only, high-contrast, senior-accessible
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   Color palette custom properties
+   ------------------------------------------------------------ */
+:root {
+  --color-primary:    #1E3A5F; /* deep blue */
+  --color-accent:     #D97706; /* amber */
+  --color-success:    #059669; /* green */
+  --color-danger:     #DC2626; /* red */
+  --color-background: #F9FAFB; /* warm gray */
+  --color-text:       #1F2937; /* near-black */
+  --color-card:       #FFFFFF; /* white */
+}
+
+/* ------------------------------------------------------------
+   Tailwind theme tokens (maps palette into Tailwind utilities)
+   ------------------------------------------------------------ */
+@theme inline {
+  --color-primary:    var(--color-primary);
+  --color-accent:     var(--color-accent);
+  --color-success:    var(--color-success);
+  --color-danger:     var(--color-danger);
+  --color-background: var(--color-background);
+  --color-text:       var(--color-text);
+  --color-card:       var(--color-card);
+}
+
+/* ------------------------------------------------------------
+   Smooth scrolling
+   ------------------------------------------------------------ */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ------------------------------------------------------------
+   Font-size toggling for accessibility
+   ------------------------------------------------------------ */
+html[data-font-size="large"] {
+  font-size: 20px;
+}
+
+html[data-font-size="x-large"] {
+  font-size: 22px;
+}
+
+/* ------------------------------------------------------------
+   Base body styles
+   ------------------------------------------------------------ */
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ------------------------------------------------------------
+   Keyboard accessibility — visible focus rings
+   ------------------------------------------------------------ */
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Remove default focus ring only when :focus-visible is used */
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ------------------------------------------------------------
+   Screen-reader-only utility
+   (Tailwind v4 does not ship .sr-only by default in all configs)
+   ------------------------------------------------------------ */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
